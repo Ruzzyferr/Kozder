@@ -45,7 +45,7 @@ Anyone wishing to follow the Speaking Club, receive weekly announcements and par
 
 [Click here to join the WhatsApp group](https://chat.whatsapp.com/L5sDZNQRGD94mnwk1iFJCT?s=cl&p=i&mlu=4&ilr=4).
 
-[Click here to open the venue location](https://maps.app.goo.gl/kJSTkibBsjGuNRfs6).
+[Click here to open the venue location](https://www.google.com/maps/search/?api=1&query=Necmettin%20Erbakan%20Mahallesi%2C%20Sabit%20Erent%C3%BCrk%20Caddesi%20No%3A20A%2C%20Merkez/Kilis).
 
 For more information, visit [kozder.com](https://kozder.com).
 
