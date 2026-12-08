@@ -11,7 +11,6 @@ export interface OrganizationSchema {
     streetAddress: string;
     addressLocality: string;
     addressRegion: string;
-    postalCode: string;
     addressCountry: string;
   };
   contactPoint: {
@@ -40,10 +39,9 @@ export const ORG_SCHEMA: OrganizationSchema = {
   ],
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Kazım Karabekir Mahallesi, İstiklal Caddesi No: 33D',
+    streetAddress: 'Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A',
     addressLocality: 'Kilis Merkez',
     addressRegion: 'Kilis',
-    postalCode: '79000',
     addressCountry: 'TR',
   },
   contactPoint: {
