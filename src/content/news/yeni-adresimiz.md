@@ -20,4 +20,4 @@ Gençlerle, gönüllülerimizle ve çalışma ortaklarımızla yeni merkezimizde
 
 Ziyaret öncesinde bilgi almak için [bilgi@kozder.com](mailto:bilgi@kozder.com) adresinden veya [+90 551 197 29 97](tel:+905511972997) numaralı telefondan bize ulaşabilirsiniz.
 
-[Adresi haritada ara](https://www.google.com/maps/search/?api=1&query=Necmettin%20Erbakan%20Mahallesi%2C%20Sabit%20Erent%C3%BCrk%20Caddesi%20No%3A20A%2C%20Merkez/Kilis)
+[Konumu haritada aç](https://www.google.com/maps?cid=4213039784295331876)
