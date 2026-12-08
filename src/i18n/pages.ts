@@ -288,7 +288,7 @@ const tr = {
         ],
         bullets: [
           'Veri sorumlusu: Gençlik Zeka Oyunları ve Kodlama Derneği (KOZ-DER)',
-          'Adres: Kazım Karabekir Mahallesi, İstiklal Caddesi No: 33D, 79000 Kilis / Türkiye',
+          'Adres: Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A, Merkez/Kilis / Türkiye',
           'E-posta: bilgi@kozder.com · Telefon: +90 551 197 29 97',
         ],
       },
@@ -706,7 +706,7 @@ const en: typeof tr = {
         ],
         bullets: [
           'Data controller: Gençlik Zeka Oyunları ve Kodlama Derneği (KOZ-DER)',
-          'Address: Kazım Karabekir Mahallesi, İstiklal Caddesi No: 33D, 79000 Kilis / Türkiye',
+          'Address: Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A, Merkez/Kilis / Türkiye',
           'Email: bilgi@kozder.com · Phone: +90 551 197 29 97',
         ],
       },
