@@ -52,7 +52,7 @@ const socialImages = {"Instagram": "data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZD
 {socials.map(s=><a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name}><span class="social-logo"><img src={socialImages[s.name]} width="19" height="19" alt="" /></span></a>)}
 </div></section>
 {navColumns.map(col=><section><h3>{col.title}</h3>{col.links.map(link=><a href={link.href} target={link.external?'_blank':undefined} rel={link.external?'noopener noreferrer':undefined}>{link.text}</a>)}</section>)}
-<section><h3>{t('footer.contact')}</h3><address>Kazım Karabekir Mh.<br />İstiklal Cd. No:33D<br />79000 Kilis · Türkiye</address><a href="tel:+905511972997">+90 551 197 29 97</a><a href="mailto:bilgi@kozder.com">bilgi@kozder.com</a></section>
+<section><h3>{t('footer.contact')}</h3><address>Necmettin Erbakan Mah.<br />Sabit Erentürk Cad. No:20A<br />Merkez/Kilis · Türkiye</address><a href="tel:+905511972997">+90 551 197 29 97</a><a href="mailto:bilgi@kozder.com">bilgi@kozder.com</a></section>
 </div>
 <div class="footer-bottom"><span>© {currentYear} KOZ-DER · {t('footer.rights')}</span><div class="footer-right"><span class="visitor"><span class="visitor-label">{lang==='en'?'Visitors':'Ziyaretçi'}</span><strong class="visitor-value" id="goatcounter-total">—</strong></span><span>Kilis · Türkiye</span></div></div>
 </div></footer></div>
