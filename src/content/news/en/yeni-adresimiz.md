@@ -20,4 +20,4 @@ We look forward to welcoming young people, volunteers and partners to our new ce
 
 Before visiting, you can contact us at [bilgi@kozder.com](mailto:bilgi@kozder.com) or [+90 551 197 29 97](tel:+905511972997).
 
-[Search for the address on the map](https://www.google.com/maps/search/?api=1&query=Necmettin%20Erbakan%20Mahallesi%2C%20Sabit%20Erent%C3%BCrk%20Caddesi%20No%3A20A%2C%20Merkez/Kilis)
+[Open the location on the map](https://www.google.com/maps?cid=4213039784295331876)
