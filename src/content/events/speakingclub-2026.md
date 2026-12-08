@@ -45,7 +45,7 @@ Speaking Club etkinliklerini takip etmek, haftalık duyurulara ulaşmak ve etkin
 
 WhatsApp grubuna katılmak için [tıklayınız](https://chat.whatsapp.com/L5sDZNQRGD94mnwk1iFJCT?s=cl&p=i&mlu=4&ilr=4).
 
-Konuma ulaşmak için [tıklayınız](https://maps.app.goo.gl/kJSTkibBsjGuNRfs6).
+Konuma ulaşmak için [tıklayınız](https://www.google.com/maps/search/?api=1&query=Necmettin%20Erbakan%20Mahallesi%2C%20Sabit%20Erent%C3%BCrk%20Caddesi%20No%3A20A%2C%20Merkez/Kilis).
 
 Detaylı bilgi için [kozder.com](https://kozder.com) adresini ziyaret edebilirsiniz.
 
