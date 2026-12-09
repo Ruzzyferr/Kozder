@@ -4,6 +4,9 @@ title_en: "KOZ-DER Has Moved to a New Address"
 date: "2026-12-09"
 category: "Dernek Haberleri"
 location: "Kilis"
+coverImage: "/images/news/yeni-adres-tabela.webp"
+images:
+  - "/images/news/yeni-adres-tabela.webp"
 summary_tr: "Dernek merkezimiz Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A, Merkez/Kilis adresine taşındı."
 summary_en: "Our association centre has moved to Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A, Merkez/Kilis."
 featured: false

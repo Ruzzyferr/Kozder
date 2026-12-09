@@ -4,6 +4,23 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "framework": "astro",
+  "redirects": [
+    {
+      "source": "/en/news/kilis-gsb",
+      "destination": "/en/news/kilis-gsb-ziyareti",
+      "permanent": true
+    },
+    {
+      "source": "/en/news/kilis-valiligi",
+      "destination": "/en/news/kilis-valiligi-ziyareti",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
@@ -11,4 +28,3 @@
     }
   ]
 }
-

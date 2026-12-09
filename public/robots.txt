@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kozder.com/sitemap.xml
+Sitemap: https://kozder.com/sitemap-index.xml
 
