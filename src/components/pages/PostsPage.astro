@@ -36,8 +36,8 @@ const sortedPosts = posts.sort(byNewest('posts', 'date'));
         {sortedPosts.map((post) => (
           <PostCard
               lang={lang}
-            title={post.data.title_tr}
-            summary={post.data.summary_tr}
+            title={lang === 'en' ? post.data.title_en : post.data.title_tr}
+            summary={lang === 'en' ? post.data.summary_en : post.data.summary_tr}
             date={post.data.date}
             tags={post.data.tags}
             slug={post.slug}

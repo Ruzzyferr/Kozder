@@ -14,14 +14,16 @@ import ShareBox from '../../components/ShareBox.astro';
 
 
 
+const title = lang === 'en' ? post.data.title_en : post.data.title_tr;
+const summary = lang === 'en' ? post.data.summary_en : post.data.summary_tr;
 const { Content } = await post.render();
 const formattedDate = formatEventDate(post.data.date, { lang });
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const alternate = alternatePath(lang, 'posts', stripLangPrefix(post.slug));
 
 const ld = articleSchema({
-  headline: post.data.title_tr,
-  description: post.data.summary_tr,
+  headline: title,
+  description: summary,
   datePublished: post.data.date,
   url,
 });
@@ -30,8 +32,8 @@ const ld = articleSchema({
 <BaseLayout
   lang={lang}
   alternate={alternate}
-  title={`${post.data.title_tr} — KOZ-DER`}
-  description={post.data.summary_tr}
+  title={`${title} — KOZ-DER`}
+  description={summary}
   jsonLd={ld}
 >
   <article class="bg-brand-paper">
@@ -45,7 +47,7 @@ const ld = articleSchema({
       <header class="mb-10">
         <time datetime={post.data.date} class="text-xs font-bold uppercase tracking-[0.2em] text-brand-stamp mb-3 block">{formattedDate}</time>
         <h1 class="font-display font-black text-4xl sm:text-5xl md:text-6xl tracking-tightest leading-[0.95] text-brand-ink">
-          {post.data.title_tr}
+          {title}
         </h1>
         {post.data.tags.length > 0 && (
           <div class="mt-6 flex flex-wrap gap-2">
