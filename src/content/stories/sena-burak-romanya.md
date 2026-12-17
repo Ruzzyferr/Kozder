@@ -1,7 +1,7 @@
 ---
 name: "Sena BURAK"
 programName: "White Rainbow — Erasmus+"
-country: "Romanya"
+country: "Romanya · Sărata Monteoru, Buzău"
 startDate: "04.12.2026"
 images:
   - "/images/stories/senaburak.jpeg"
@@ -9,13 +9,13 @@ images:
   - "/images/stories/senaburak2.jpeg"
   - "/images/stories/senaburak3.jpeg"
   - "/images/stories/senaburak4.jpeg"
-summary: "4–13 Aralık 2026 tarihlerinde Romanya’da White Rainbow projesine katılan Sena Burak için bu yolculuk; üretmenin, paylaşmanın ve farklı bakış açılarıyla bir araya gelmenin keyfini yaşadığı, dostluklarla dolu çok özel bir deneyim oldu."
+summary: "4–13 Aralık 2026 tarihlerinde Romanya’nın Buzău bölgesinde White Rainbow projesine katılan Sena Burak için bu yolculuk; üretmenin, paylaşmanın ve farklı bakış açılarıyla bir araya gelmenin keyfini yaşadığı, dostluklarla dolu çok özel bir deneyim oldu."
 featured: true
 ---
 
 ## Romanya’da White Rainbow Deneyimim
 
-**4–13 Aralık 2026** tarihleri arasında Romanya’da gerçekleştirilen **White Rainbow** projesine katıldım. Bu proje benim için yalnızca yeni bir ülkeyi ve farklı kültürleri tanıdığım bir yurtdışı deneyimi değildi; aynı zamanda üretmenin, paylaşmanın ve farklı bakış açılarıyla bir araya gelmenin keyfini yaşadığım çok özel bir süreç oldu.
+**4–13 Aralık 2026** tarihleri arasında Romanya’nın Buzău bölgesindeki **Sărata Monteoru**’da, **Fundația pentru Tineret Buzău** ev sahipliğinde gerçekleştirilen **White Rainbow** projesine katıldım. Bu proje benim için yalnızca yeni bir ülkeyi ve farklı kültürleri tanıdığım bir yurtdışı deneyimi değildi; aynı zamanda üretmenin, paylaşmanın ve farklı bakış açılarıyla bir araya gelmenin keyfini yaşadığım çok özel bir süreç oldu.
 
 Projeye **KOZ-DER**’in gönderici kuruluş olarak açtığı çağrı aracılığıyla başvurdum. Başvuru ve görüşme sürecinden yola çıkışa kadar her adımda yanımda olan bir ekip olduğunu bilmek, bu yolculuğa çok daha güvenle başlamamı sağladı.
 
@@ -50,6 +50,6 @@ deneyimleme fırsatı buldum. Benim için hem kişisel olarak büyüdüğüm hem
 
 ## Teşekkür
 
-Bu sürece adım atmama vesile olan ve desteğini hiçbir zaman esirgemeyen gönderici derneğim **KOZ-DER**’e ve bizi ağırlayan **ev sahibi kuruluşa** içtenlikle teşekkür ederim.
+Bu sürece adım atmama vesile olan ve desteğini hiçbir zaman esirgemeyen gönderici derneğim **KOZ-DER**’e ve bizi Sărata Monteoru’da en iyi şekilde ağırlayan ev sahibi kuruluş **Fundația pentru Tineret Buzău**’ya içtenlikle teşekkür ederim.
 
 Bu yolculuğun, benzer fırsatları değerlendirmek isteyen arkadaşlarıma da ilham vermesini diliyorum. Eğer siz de böyle bir deneyimi düşünüyorsanız, ilk adımı atmaktan çekinmeyin.
