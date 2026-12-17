@@ -1,7 +1,7 @@
 ---
 name: "Sena BURAK"
 programName: "White Rainbow — Erasmus+"
-country: "Romania"
+country: "Romania · Sărata Monteoru, Buzău"
 startDate: "04.12.2026"
 images:
   - "/images/stories/senaburak.jpeg"
@@ -9,13 +9,13 @@ images:
   - "/images/stories/senaburak2.jpeg"
   - "/images/stories/senaburak3.jpeg"
   - "/images/stories/senaburak4.jpeg"
-summary: "For Sena Burak, the White Rainbow project in Romania (4–13 December 2026) was a special journey of creating, sharing and coming together with different perspectives, and of making lasting friendships."
+summary: "For Sena Burak, the White Rainbow project in Buzău, Romania (4–13 December 2026) was a special journey of creating, sharing and coming together with different perspectives, and of making lasting friendships."
 featured: true
 ---
 
 ## My White Rainbow Experience in Romania
 
-From **4 to 13 December 2026** I took part in the **White Rainbow** project in Romania. For me it was not only a trip abroad where I got to know a new country and different cultures; it was also a very special process in which I enjoyed creating, sharing and coming together with different perspectives.
+From **4 to 13 December 2026** I took part in the **White Rainbow** project, hosted by **Fundația pentru Tineret Buzău** in **Sărata Monteoru**, Buzău, Romania. For me it was not only a trip abroad where I got to know a new country and different cultures; it was also a very special process in which I enjoyed creating, sharing and coming together with different perspectives.
 
 I applied through the call opened by **KOZ-DER** as the sending organisation. Knowing that there was a team beside me at every step, from the application and interview to the day of departure, let me start this journey with much more confidence.
 
@@ -50,6 +50,6 @@ It was a journey in which I grew personally and collected wonderful friendships.
 
 ## Thank You
 
-I sincerely thank my sending organisation **KOZ-DER**, which made it possible for me to take this step and never withheld its support, and the **host organisation** that welcomed us.
+I sincerely thank my sending organisation **KOZ-DER**, which made it possible for me to take this step and never withheld its support, and our host organisation **Fundația pentru Tineret Buzău**, which welcomed us so warmly in Sărata Monteoru.
 
 I hope this journey inspires friends who want to make use of similar opportunities. If you are thinking about an experience like this, don't hesitate to take the first step.
