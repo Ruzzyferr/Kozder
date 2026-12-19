@@ -2,7 +2,7 @@
 title_tr: "KOZ-DER Speaking Club"
 title_en: "KOZ-DER Speaking Club"
 date: "2026-12-11"
-time: "19:00"
+time: "20:00"
 location: "KOZ-DER Dernek Merkezi — Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A, Merkez/Kilis"
 coverImage: "/images/events/speakingclub-yeni-adres-2026.webp"
 coverFit: "contain"
@@ -34,7 +34,7 @@ Farklı İngilizce seviyelerinden katılımcılara açık olan Speaking Club’d
 ## Etkinlik Bilgileri
 
 - Gün: Her Cuma
-- Saat: 19:00
+- Saat: 20:00
 - Yer: KOZ-DER Dernek Merkezi — Necmettin Erbakan Mahallesi, Sabit Erentürk Caddesi No:20A, Merkez/Kilis
 - Etkinlik Türü: Yüz yüze
 - Katılım: Ücretsiz
