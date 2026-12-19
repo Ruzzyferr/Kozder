@@ -39,5 +39,5 @@ Speaking Club’ın amacı kusursuz İngilizce konuşmak değil; **konuşmaya ce
 
 Speaking Club **herkese açık ve ücretsiz**. Farklı İngilizce seviyelerinden herkesi bekliyoruz.
 
-- 📅 **Yüz yüze:** Her Cuma 19.00, **KOZ-DER** Dernek Merkezi — [etkinlik sayfası](/etkinlikler/speakingclub-2026)
+- 📅 **Yüz yüze:** Her Cuma 20.00, **KOZ-DER** Dernek Merkezi — [etkinlik sayfası](/etkinlikler/speakingclub-2026)
 - 💻 **Online:** Her Çarşamba 21.00, Google Meet — [Online Speaking Club](/etkinlikler/online-speaking-club-2026)
