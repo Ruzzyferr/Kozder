@@ -39,5 +39,5 @@ Speaking Club is not about speaking perfect English; it is about **finding the c
 
 Speaking Club is **open to everyone and free**. People of all English levels are welcome.
 
-- 📅 **In person:** Every Friday at 19:00, **KOZ-DER** Association Centre — [event page](/en/events/speakingclub-2026)
+- 📅 **In person:** Every Friday at 20:00, **KOZ-DER** Association Centre — [event page](/en/events/speakingclub-2026)
 - 💻 **Online:** Every Wednesday at 21:00, Google Meet — [Online Speaking Club](/en/events/online-speaking-club-2026)
