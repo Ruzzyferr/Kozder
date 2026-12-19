@@ -1,7 +1,7 @@
 ---
 title_tr: "White Rainbow’da Türkiye’yi ve KOZ-DER’i Temsil Ettik"
 title_en: "We Represented Türkiye and KOZ-DER at White Rainbow"
-date: "2026-12-19"
+date: "2026-12-13"
 category: "Erasmus+ Eğitim Kursu"
 location: "Sărata Monteoru & Buzău, Romanya"
 coverImage: "/images/news/whiterainbow2026.jpeg"
