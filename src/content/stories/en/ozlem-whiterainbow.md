@@ -122,7 +122,7 @@ On the last day, after our farewell meal, we exchanged lovely gifts and said goo
 
 Sometimes you come home from a project with more than a certificate of participation, a few photos or the names of the places you visited. What stays with you might be a little game someone taught you, someone else’s life story, a question you asked yourself or a side of yourself you’d never noticed before. I left Romania with all of those things.
 
-My heartfelt thanks to our sending organisation, **KOZ-DER**, to its president, **Mevlüde ÖZKARACA**, and to **Halil ÖZKARACA** for helping me set out on this wonderful journey. I’d also like to give a special thank you to Sena, my fellow participant from Türkiye, who supported me every step of the way.
+My heartfelt thanks to our sending organisation, **KOZ-DER**, to its president, **Mevlide ÖZKARACA**, and to **Halil ÖZKARACA** for helping me set out on this wonderful journey. I’d also like to give a special thank you to Sena, my fellow participant from Türkiye, who supported me every step of the way.
 
 Thank you to Tolea Catalina, Bogdan and Jasmina from our host organisation for their care, support and hospitality throughout the project. I’m sending lots of love to my dear friends Chelsea, Dimitri, Rızvan, Noah, Irina, Draga and all my teammates I haven’t been able to name here. You were always there for me and helped me make unforgettable memories on this trip.
 
