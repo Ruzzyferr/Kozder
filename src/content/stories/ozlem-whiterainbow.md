@@ -122,7 +122,7 @@ Son gün, veda yemeğimizin ardından birbirimize güzel hediyelerimizi verdik v
 
 Bazen bir projeden geriye yalnızca katılım sertifikası, birkaç fotoğraf ya da ziyaret ettiğiniz yerlerin isimleri kalmaz. Bazen bir insanın size öğrettiği küçük bir oyun, bir başkasının anlattığı hayat hikâyesi, kendinize sorduğunuz bir soru ya da daha önce hiç fark etmediğiniz bir yönünüz kalır. Ben Romanya’dan bunların hepsiyle ayrıldım.
 
-Bu güzel yolculuğa çıkmamda bana destek olan gönderici kuruluşumuz **KOZ-DER’e**, KOZ-DER Başkanı **Mevlüde ÖZKARACA’ya** ve **Halil ÖZKARACA’ya** çok teşekkür ederim. Aynı zamanda bu yolculukta benimle aynı ülkeden gelen ve her konuda bana destek olan katılımcı arkadaşım Sena’ya da ayrıca teşekkür etmek istiyorum.
+Bu güzel yolculuğa çıkmamda bana destek olan gönderici kuruluşumuz **KOZ-DER’e**, KOZ-DER Başkanı **Mevlide ÖZKARACA’ya** ve **Halil ÖZKARACA’ya** çok teşekkür ederim. Aynı zamanda bu yolculukta benimle aynı ülkeden gelen ve her konuda bana destek olan katılımcı arkadaşım Sena’ya da ayrıca teşekkür etmek istiyorum.
 
 Ev sahibi kuruluşumuzdan Tolea Catalina’ya, Bogdan’a ve Jasmina’ya proje boyunca gösterdikleri ilgi, destek ve misafirperverlik için teşekkür ederim. Beni her zaman ve her konuda destekleyen, bu yolculukta unutulmaz anılar biriktirmeme vesile olan sevgili arkadaşlarım Chelsea, Dimitri, Rızvan, Noah, Irina, Draga ve burada ismini yazamadığım tüm ekip arkadaşlarıma kocaman sevgilerimi gönderiyorum.
 
