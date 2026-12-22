@@ -9,7 +9,7 @@ location: "Sărata-Monteoru & Buzău, Romanya"
 startDate: "24.02.2027"
 endDate: "06.03.2027"
 applicationDeadline: "2027-01-05"
-coverImage: "/images/projects/kozder-romanya-2027.jpg"
+coverImage: "/images/projects/kozder-romanya-2027-v2.jpg"
 coverFit: "contain"
 applicationUrl: "https://forms.gle/UtTUPxkLbc3MQwnF6"
 applicationLabel: "KOZ-DER Başvuru Formu"
@@ -20,12 +20,12 @@ eligibility:
   duration: "Varış ve ayrılış dâhil 11 gün"
   language: "Grup çalışmalarına katılabilecek düzeyde İngilizce"
   covered: "Konaklama, yemek ve mesafe bandı sınırına kadar uygun seyahat giderleri"
-  upfront: "ODEN kişi başı 10 avro katılım ücreti alacak. Seyahat sigortası katılımcıya ait. Biletleri katılımcı önceden satın alır."
-summary_tr: "KOZ-DER, Accept Only Essential Cookies projesi için Türkiye’den 4 genç ve 1 grup lideri seçecek. Son başvuru 5 Ocak 2027. Ev sahibi kuruluş kişi başı 10 avro katılım ücreti alacak."
-summary_en: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027. The host will charge €10 per person."
+  upfront: "Seyahat sigortası katılımcıya ait. Biletleri katılımcı önceden satın alır."
+summary_tr: "KOZ-DER, Accept Only Essential Cookies projesi için Türkiye’den 4 genç ve 1 grup lideri seçecek. Son başvuru 5 Ocak 2027."
+summary_en: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027."
 ---
 
-KOZ-DER olarak **24 Şubat–6 Mart 2027** tarihlerinde Romanya’nın Sărata-Monteoru ve Buzău kentlerinde düzenlenecek **Accept Only Essential Cookies** adlı Erasmus+ gençlik değişimi için Türkiye ekibini oluşturuyoruz. Ev sahibi kuruluş ODEN Nehoiu, **kişi başı 10 avro katılım ücreti** alacak.
+KOZ-DER olarak **24 Şubat–6 Mart 2027** tarihlerinde Romanya’nın Sărata-Monteoru ve Buzău kentlerinde düzenlenecek **Accept Only Essential Cookies** adlı Erasmus+ gençlik değişimi için Türkiye ekibini oluşturuyoruz. Ev sahibi kuruluş ODEN Nehoiu.
 
 Son başvuru tarihi **5 Ocak 2027**. Türkiye ekibinde yer almak isteyen adayların bu tarihe kadar proje sayfasındaki başvuru formunu doldurması gerekiyor.
 
