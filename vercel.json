@@ -6,6 +6,16 @@
   "framework": "astro",
   "redirects": [
     {
+      "source": "/haberler/accept-only-essential-cookies",
+      "destination": "/projeler/accept-only-essential-cookies",
+      "permanent": true
+    },
+    {
+      "source": "/en/news/accept-only-essential-cookies",
+      "destination": "/en/projects/accept-only-essential-cookies",
+      "permanent": true
+    },
+    {
       "source": "/en/news/kilis-gsb",
       "destination": "/en/news/kilis-gsb-ziyareti",
       "permanent": true
