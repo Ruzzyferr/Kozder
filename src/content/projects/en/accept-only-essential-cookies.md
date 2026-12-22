@@ -9,7 +9,7 @@ location: "Sărata-Monteoru & Buzău, Romania"
 startDate: "24.02.2027"
 endDate: "06.03.2027"
 applicationDeadline: "2027-01-05"
-coverImage: "/images/projects/kozder-romanya-2027.jpg"
+coverImage: "/images/projects/kozder-romanya-2027-v2.jpg"
 coverFit: "contain"
 applicationUrl: "https://forms.gle/UtTUPxkLbc3MQwnF6"
 applicationLabel: "Apply through KOZ-DER"
@@ -20,12 +20,12 @@ eligibility:
   duration: "11 days including arrival and departure"
   language: "Good spoken English"
   covered: "Accommodation, meals and eligible travel costs up to the distance band limit"
-  upfront: "ODEN charges €10 per person. Participants pay for insurance and buy tickets in advance."
-summary_tr: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027. The host will charge €10 per person."
-summary_en: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027. The host will charge €10 per person."
+  upfront: "Participants pay for insurance and buy tickets in advance."
+summary_tr: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027."
+summary_en: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027."
 ---
 
-KOZ-DER is selecting the team from Türkiye for **Accept Only Essential Cookies**, an Erasmus+ youth exchange in Sărata-Monteoru and Buzău, Romania, from **24 February to 6 March 2027**. The host organisation, ODEN Nehoiu, will charge a **participation fee of €10 per person**.
+KOZ-DER is selecting the team from Türkiye for **Accept Only Essential Cookies**, an Erasmus+ youth exchange in Sărata-Monteoru and Buzău, Romania, from **24 February to 6 March 2027**. ODEN Nehoiu is hosting the exchange.
 
 Applications close on **5 January 2027**. To join the team from Türkiye, please complete the application form on this page by this date.
 
