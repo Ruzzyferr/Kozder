@@ -14,7 +14,7 @@ coverFit: "contain"
 applicationUrl: "https://forms.gle/UtTUPxkLbc3MQwnF6"
 applicationLabel: "Apply through KOZ-DER"
 infoPackUrl: "https://kozder.com/images/news/accept-only-essential-cookies-info.pdf"
-featured: false
+featured: true
 eligibility:
   age: "4 participants aged 16–25 and 1 group leader over 18"
   duration: "11 days including arrival and departure"
