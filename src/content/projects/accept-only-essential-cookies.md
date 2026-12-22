@@ -14,7 +14,7 @@ coverFit: "contain"
 applicationUrl: "https://forms.gle/UtTUPxkLbc3MQwnF6"
 applicationLabel: "KOZ-DER Başvuru Formu"
 infoPackUrl: "https://kozder.com/images/news/accept-only-essential-cookies-info.pdf"
-featured: false
+featured: true
 eligibility:
   age: "16–25 yaşında 4 genç ve 18 yaşından büyük 1 grup lideri"
   duration: "Varış ve ayrılış dâhil 11 gün"
