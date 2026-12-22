@@ -1,5 +1,5 @@
 ---
-title_tr: "Accept Only Essential Cookies | Romanya Gençlik Değişimi"
+title_tr: "Accept Only Essential Cookies | Youth Exchange in Romania"
 title_en: "Accept Only Essential Cookies | Youth Exchange in Romania"
 programType: "ERASMUS"
 year: 2027
@@ -21,7 +21,7 @@ eligibility:
   language: "Good spoken English"
   covered: "Accommodation, meals and eligible travel costs up to the distance band limit"
   upfront: "ODEN charges €10 per person. Participants pay for insurance and buy tickets in advance."
-summary_tr: "KOZ-DER, Accept Only Essential Cookies projesi için Türkiye’den 4 genç ve 1 grup lideri seçecek. Son başvuru 5 Ocak 2027. Ev sahibi kuruluş kişi başı 10 avro katılım ücreti alacak."
+summary_tr: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027. The host will charge €10 per person."
 summary_en: "KOZ-DER is selecting four young people and one group leader from Türkiye for Accept Only Essential Cookies. Apply by 5 January 2027. The host will charge €10 per person."
 ---
 
