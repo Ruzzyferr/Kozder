@@ -122,6 +122,132 @@ import SpecialDaySplash from '../components/SpecialDaySplash.astro';
     </main>
 
     <Footer lang={lang} />
+
+    {['/', '/en', '/en/', '/etkinlikler', '/etkinlikler/', '/en/events', '/en/events/', '/iletisim', '/iletisim/', '/en/contact', '/en/contact/'].includes(Astro.url.pathname) && (
+      <section id="kozder-ads-privacy" class="container mx-auto px-4 py-3" aria-label={lang === 'tr' ? 'Reklam ölçümü tercihi' : 'Advertising measurement preference'}>
+        <div id="kozder-ads-choice" hidden class="card p-4 bg-white text-sm fixed bottom-3 left-3 right-3 sm:left-auto sm:max-w-md" style="z-index:90; box-shadow:0 6px 24px #20293628;">
+          <p class="font-bold mb-1">{lang === 'tr' ? 'İsteğe bağlı reklam ölçümü (18+)' : 'Optional advertising measurement (18+)'}</p>
+          <p class="mb-3">{lang === 'tr'
+            ? '18 yaş ve üzerindeyseniz, KOZ-DER’in ücretsiz Google reklamlarının etkisini ölçmek için reklam tıklama kimlikleri ve ölçüm çerezlerinin Google’a (yurt dışına) aktarılmasına izin verebilirsiniz. Adınız, e-posta adresiniz, telefonunuz veya mesajınız reklam ölçümüne gönderilmez. Kişiselleştirilmiş reklam yapılmaz. İzin vermeden de sitenin ve formun tamamını kullanabilirsiniz.'
+            : 'If you are 18 or older, you can allow advertising click identifiers and measurement cookies to be shared with Google (including internationally) to measure the impact of KOZ-DER’s free ads. Your name, email, phone and message are not sent for ad measurement. Ads are not personalised. You can use the entire site and form without agreeing.'} <a class="underline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy</a>.</p>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="kozder-ads-allow" class="border rounded px-3 py-2 font-semibold">{lang === 'tr' ? '18+ yaşındayım, izin veriyorum' : 'I am 18+, allow measurement'}</button>
+            <button type="button" id="kozder-ads-deny" class="border rounded px-3 py-2 font-semibold">{lang === 'tr' ? 'İzin vermiyorum' : 'Do not allow'}</button>
+          </div>
+        </div>
+        <button type="button" id="kozder-ads-change" hidden class="text-xs underline">{lang === 'tr' ? 'Reklam ölçümü tercihini değiştir' : 'Change advertising measurement preference'}</button>
+        <p id="kozder-contact-success" hidden role="status" class="card p-4 text-sm font-semibold bg-white mt-3">{lang === 'tr' ? 'Mesajınız iletildi. Teşekkür ederiz!' : 'Your message was sent. Thank you!'}</p>
+      </section>
+    )}
+    <script is:inline>
+      (() => {
+        // Basic consent mode. Only these non-sensitive pages can load the ad tag.
+        const section = document.getElementById('kozder-ads-privacy');
+        if (!section || location.hostname !== 'kozder.com') return;
+        const panel = document.getElementById('kozder-ads-choice');
+        const change = document.getElementById('kozder-ads-change');
+        const consentKey = 'kozder-ads-measurement-v1';
+        const pendingKey = 'kozder-contact-pending-v1';
+        const tagId = 'AW-18510994671';
+        const conversionId = tagId + '/c58ACM7W4NodEO-53fpE';
+        let loaded = false;
+        let choice;
+        try { choice = sessionStorage.getItem(consentKey); } catch { return; }
+        function showChoice() {
+          panel.hidden = false;
+          change.hidden = true;
+        }
+        function loadTag() {
+          if (loaded || choice !== 'allow') return;
+          loaded = true;
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+          window.gtag('consent', 'default', { ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied', analytics_storage:'denied' });
+          window.gtag('consent', 'update', { ad_storage:'granted', ad_user_data:'granted', ad_personalization:'denied', analytics_storage:'denied' });
+          window.gtag('set', 'allow_google_signals', false);
+          window.gtag('set', 'allow_ad_personalization_signals', false);
+          window.gtag('js', new Date());
+          const plain = new URL(location.origin + location.pathname);
+          const qp = new URL(location.href).searchParams;
+          // Only Google ad click identifiers, never arbitrary query parameters.
+          for (const key of ['gclid','gbraid','wbraid']) {
+            const val = qp.get(key);
+            if (val && /^[A-Za-z0-9_-]{1,256}$/.test(val)) plain.searchParams.set(key,val);
+          }
+          window.gtag('config', tagId, { allow_google_signals:false, allow_ad_personalization_signals:false, send_page_view:false, page_location:plain.href, page_referrer:'' });
+          const script = document.createElement('script');
+          script.async = true;
+          script.src = 'https://www.googletagmanager.com/gtag/js?id=' + tagId;
+          script.referrerPolicy = 'no-referrer';
+          document.head.append(script);
+        }
+        function decide(value) {
+          try { sessionStorage.setItem(consentKey, value); } catch { return; }
+          choice = value;
+          panel.hidden = true;
+          change.hidden = false;
+          if (value === 'allow') loadTag();
+          if (value === 'deny') {
+            try { sessionStorage.removeItem(pendingKey); } catch {}
+            // Remove first-party Google ad cookies and stop any loaded tag on reload.
+            for (const cookie of document.cookie.split(';')) {
+              const name = cookie.split('=')[0].trim();
+              if (/^_gcl_/.test(name)) {
+                document.cookie = name + '=;Max-Age=0;path=/;Secure;SameSite=Lax';
+                document.cookie = name + '=;Max-Age=0;path=/;domain=kozder.com;Secure;SameSite=Lax';
+              }
+            }
+            if (loaded) location.reload();
+          }
+        }
+        document.getElementById('kozder-ads-allow').addEventListener('click', () => decide('allow'));
+        document.getElementById('kozder-ads-deny').addEventListener('click', () => decide('deny'));
+        change.addEventListener('click', showChoice);
+        if (choice === 'allow') { change.hidden=false; loadTag(); }
+        else if (choice === 'deny') change.hidden=false;
+        else showChoice();
+
+        // Only the general contact form, never youth feedback, safeguarding, or external forms.
+        const isContact = /^\/(iletisim|en\/contact)\/?$/.test(location.pathname);
+        if (!isContact) return;
+        const form = document.querySelector('form[action="https://formsubmit.co/bilgi@kozder.com"]');
+        if (!form) return;
+
+        // FormSubmit's documented _next redirect runs after successful delivery.
+        // Match a per-submit nonce in session storage. No ordinary page views count.
+        const result = new URL(location.href);
+        const returned = result.searchParams.get('kozder_contact_success');
+        if (returned) {
+          let pending = null;
+          try { pending = JSON.parse(sessionStorage.getItem(pendingKey) || 'null'); sessionStorage.removeItem(pendingKey); } catch {}
+          result.searchParams.delete('kozder_contact_success');
+          history.replaceState(null, '', result.href);
+          if (pending && typeof pending.token === 'string' && pending.token === returned && Date.now() - pending.created < 60 * 60 * 1000 && Date.now() >= pending.created) {
+            document.getElementById('kozder-contact-success').hidden = false;
+            if (choice === 'allow') {
+              loadTag();
+              window.gtag('event','conversion',{send_to:conversionId, transaction_id:pending.token, page_location:location.origin+location.pathname, page_referrer:''});
+            }
+          }
+        }
+        form.addEventListener('submit', () => {
+          let next = form.querySelector('input[name="_next"][data-kozder-measurement]');
+          if (next) next.remove();
+          try { sessionStorage.removeItem(pendingKey); } catch {}
+          if (choice !== 'allow' || !window.crypto || !crypto.randomUUID) return;
+          const token = crypto.randomUUID();
+          try { sessionStorage.setItem(pendingKey, JSON.stringify({token, created:Date.now()})); } catch { return; }
+          const url = new URL(location.origin + location.pathname);
+          url.searchParams.set('kozder_contact_success', token);
+          next = document.createElement('input');
+          next.type = 'hidden';
+          next.name = '_next';
+          next.dataset.kozderMeasurement = '1';
+          next.value = url.href;
+          form.append(next);
+        });
+      })();
+    </script>
     <SpecialDaySplash lang={lang} />
   </body>
 </html>
@@ -837,3 +963,4 @@ import SpecialDaySplash from '../components/SpecialDaySplash.astro';
 }
 @media(prefers-reduced-motion:reduce){.site-content .mission-card,.site-content .value-tile{transition:none}.site-content :is(.card-hover,a>.card,.mission-card,.value-tile):hover{transform:none}}
 </style>
+
